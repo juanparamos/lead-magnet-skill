@@ -1,0 +1,11 @@
+{
+  "default_format": "{{DEFAULT_FORMAT}}",
+  "preferred_length": "{{PREFERRED_LENGTH}}",
+  "distribution_channels": [
+    "{{CHANNEL_1}}",
+    "{{CHANNEL_2}}"
+  ],
+  "email_tool": "{{EMAIL_TOOL}}",
+  "landing_page_builder": "{{LANDING_PAGE_BUILDER}}",
+  "notion_assets_db_id": "{{NOTION_ASSETS_DB_ID}}"
+}
